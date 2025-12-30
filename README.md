@@ -1,2 +1,1 @@
-# test
-test repository
+testing codes to practice python
